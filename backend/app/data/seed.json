@@ -1,0 +1,248 @@
+[
+  {
+    "code": "CREATE_REQUEST",
+    "description": "Create a new request",
+    "category": "System Usage",
+    "en": "Open Requests and choose New Request. Select the form, complete required fields, attach any required documents, review the details and select Submit. The system will validate the form and start its configured workflow.",
+    "km": "ចូលទៅកាន់ Requests ហើយជ្រើសរើស New Request។ ជ្រើសរើសទម្រង់ បំពេញព័ត៌មានដែលត្រូវការ ពិនិត្យឡើងវិញ ហើយចុច Submit។ ប្រព័ន្ធនឹងពិនិត្យសុពលភាព និងចាប់ផ្តើមលំហូរការងារតាមការកំណត់។",
+    "examples": [
+      "How do I create a request?",
+      "I want to submit a new request",
+      "Where can I create a new form?",
+      "Show me how to make a request",
+      "create request form",
+      "របៀបបង្កើតសំណើថ្មី"
+    ]
+  },
+  {
+    "code": "VIEW_REQUEST",
+    "description": "Find submitted requests",
+    "category": "System Usage",
+    "en": "Open My Requests (or Requests > My Requests) to see your drafts and submitted forms. Search by reference or date, then open a request to view its details.",
+    "km": "ចូលទៅកាន់ My Requests ដើម្បីមើលសំណើព្រាង និងសំណើដែលបានដាក់។ អ្នកអាចស្វែងរកតាមលេខយោង ឬកាលបរិច្ឆេទ ហើយបើកសំណើដើម្បីមើលព័ត៌មានលម្អិត។",
+    "examples": [
+      "Where can I see my submitted forms?",
+      "How do I view my requests?",
+      "find a request I submitted",
+      "show my request list",
+      "មើលសំណើរបស់ខ្ញុំនៅឯណា"
+    ]
+  },
+  {
+    "code": "EDIT_REQUEST",
+    "description": "Edit an existing request",
+    "category": "System Usage",
+    "en": "Open My Requests and select the request. If it is still a Draft, choose Edit, update the fields and save. Submitted requests may be locked; available edits depend on workflow rules and your permissions.",
+    "km": "ចូល My Requests ហើយបើកសំណើ។ ប្រសិនបើស្ថានភាពជា Draft សូមជ្រើសរើស Edit កែព័ត៌មាន ហើយរក្សាទុក។ សំណើដែលបានដាក់អាចត្រូវបានចាក់សោ អាស្រ័យលើលំហូរការងារ និងសិទ្ធិរបស់អ្នក។",
+    "examples": [
+      "How can I edit my request?",
+      "Can I change a submitted form?",
+      "update an existing request",
+      "edit request details",
+      "កែសំណើរបស់ខ្ញុំ"
+    ]
+  },
+  {
+    "code": "GENERAL_HELP",
+    "description": "General system help",
+    "category": "System Usage",
+    "en": "I can help with creating, viewing, editing and tracking requests, approval steps, and common IT issues. Choose a suggested question or describe what you are trying to do.",
+    "km": "ខ្ញុំអាចជួយអំពីការបង្កើត មើល កែ និងតាមដានសំណើ ការអនុម័ត និងបញ្ហា IT ទូទៅ។ សូមជ្រើសរើសសំណួរដែលបានណែនាំ ឬពិពណ៌នាអំពីអ្វីដែលអ្នកចង់ធ្វើ។",
+    "examples": [
+      "Help me use the system",
+      "What can you help me with?",
+      "I need help with the workflow system",
+      "system help",
+      "ជួយខ្ញុំប្រើប្រព័ន្ធ"
+    ]
+  },
+  {
+    "code": "CANCEL_REQUEST",
+    "description": "Cancel or withdraw a request",
+    "category": "Request Management",
+    "en": "Open My Requests, select the request and look for Withdraw or Cancel in its actions. This option is available only when the current workflow status and your permissions allow it. If it is unavailable, contact the assigned approver or IT support. This demo does not change company requests.",
+    "km": "ចូល My Requests បើកសំណើ ហើយពិនិត្យមើលជម្រើស Withdraw ឬ Cancel។ ជម្រើសនេះអាចប្រើបានតែពេលស្ថានភាពការងារ និងសិទ្ធិរបស់អ្នកអនុញ្ញាត។ ប្រសិនបើមិនឃើញ សូមទាក់ទងអ្នកអនុម័ត ឬ IT។ កំណែសាកល្បងនេះមិនកែប្រែសំណើរបស់ក្រុមហ៊ុនទេ។",
+    "examples": [
+      "How do I cancel my request?",
+      "I want to withdraw my submission",
+      "Can I delete a submitted request?",
+      "stop a request I submitted",
+      "cancel my form",
+      "បោះបង់សំណើរបស់ខ្ញុំ"
+    ]
+  },
+  {
+    "code": "CHECK_STATUS",
+    "description": "Check a request status",
+    "category": "Request Management",
+    "en": "Open My Requests, find your request and open its details. The current status is shown with the request. This demo provides instructions only and cannot look up live company requests.",
+    "km": "ចូល My Requests ស្វែងរកសំណើ ហើយបើកព័ត៌មានលម្អិត។ ស្ថានភាពបច្ចុប្បន្ននឹងបង្ហាញនៅទីនោះ។ កំណែសាកល្បងនេះផ្តល់តែការណែនាំ និងមិនអាចស្វែងរកសំណើពិតរបស់ក្រុមហ៊ុនបានទេ។",
+    "examples": [
+      "Where do I check request status?",
+      "What is the status of my form?",
+      "track my request",
+      "check submission progress",
+      "ពិនិត្យស្ថានភាពសំណើ"
+    ]
+  },
+  {
+    "code": "CHANGE_STATUS",
+    "description": "Understand status changes",
+    "category": "Request Management",
+    "en": "Open the request and use the available action, such as Submit for a complete Draft. Status transitions depend on workflow rules and your permissions; employees cannot manually set every status. This demo cannot change company request statuses.",
+    "km": "បើកសំណើ ហើយប្រើសកម្មភាពដែលមាន ដូចជា Submit សម្រាប់ Draft ដែលបានបំពេញរួច។ ការផ្លាស់ប្តូរស្ថានភាពអាស្រ័យលើច្បាប់លំហូរការងារ និងសិទ្ធិរបស់អ្នក។ កំណែសាកល្បងនេះមិនអាចផ្លាស់ប្តូរស្ថានភាពសំណើពិតបានទេ។",
+    "examples": [
+      "How do I change my form status?",
+      "Can I change Draft to Submitted?",
+      "update the status of my request",
+      "Why can't I change status?",
+      "change request status",
+      "ប្តូរស្ថានភាពសំណើ"
+    ]
+  },
+  {
+    "code": "RESUBMIT_REQUEST",
+    "description": "Resubmit a rejected request",
+    "category": "Request Management",
+    "en": "Open the rejected request and read the reviewer comments. Choose Edit or Resubmit if available, address each requested change, then submit again. The available action depends on workflow rules and your permissions.",
+    "km": "បើកសំណើដែលត្រូវបានបដិសេធ ហើយអានមតិយោបល់របស់អ្នកពិនិត្យ។ ជ្រើស Edit ឬ Resubmit ប្រសិនបើមាន កែតម្រូវតាមការណែនាំ ហើយដាក់ស្នើម្តងទៀត។ សកម្មភាពអាស្រ័យលើច្បាប់ និងសិទ្ធិ។",
+    "examples": [
+      "How do I resubmit a rejected request?",
+      "My request was rejected; what next?",
+      "submit rejected form again",
+      "fix and resubmit my request",
+      "ដាក់សំណើដែលត្រូវបានបដិសេធម្តងទៀត"
+    ]
+  },
+  {
+    "code": "APPROVAL_PROCESS",
+    "description": "Understand request approvals",
+    "category": "Workflow",
+    "en": "After submission, the system routes a request to the configured approvers. You can usually follow progress in the request details. The exact approvers and timing depend on the form and organization workflow.",
+    "km": "បន្ទាប់ពីដាក់ស្នើ ប្រព័ន្ធនឹងបញ្ជូនសំណើទៅអ្នកអនុម័តដែលបានកំណត់។ ជាទូទៅ អ្នកអាចតាមដានវឌ្ឍនភាពក្នុងព័ត៌មានលម្អិតសំណើ។ អ្នកអនុម័ត និងពេលវេលាអាស្រ័យលើទម្រង់ និងលំហូរការងាររបស់អង្គការ។",
+    "examples": [
+      "Who approves my request?",
+      "What happens after submission?",
+      "Explain the approval process",
+      "why does my request need approval",
+      "ការអនុម័តសំណើដំណើរការយ៉ាងដូចម្តេច"
+    ]
+  },
+  {
+    "code": "VIEW_APPROVAL_HISTORY",
+    "description": "View approval history",
+    "category": "Workflow",
+    "en": "Open the request details and select Approval History or Activity, if available. It shows recorded review steps and comments. Visibility may depend on your permissions.",
+    "km": "បើកព័ត៌មានលម្អិតសំណើ ហើយជ្រើសរើស Approval History ឬ Activity ប្រសិនបើមាន។ វាបង្ហាញជំហានពិនិត្យ និងមតិយោបល់ដែលបានកត់ត្រា។ ការមើលអាចអាស្រ័យលើសិទ្ធិរបស់អ្នក។",
+    "examples": [
+      "Where can I see approval history?",
+      "Who has reviewed my request?",
+      "view approver comments",
+      "show request activity",
+      "មើលប្រវត្តិការអនុម័ត"
+    ]
+  },
+  {
+    "code": "REQUEST_CHANGE",
+    "description": "Request support to change existing workflow or user information",
+    "category": "Support Requests",
+    "en": "I can help submit a change request for the support team to review. I will not change production data. Choose whether you want instructions or would like to submit a structured support request.",
+    "km": "ខ្ញុំអាចជួយដាក់សំណើកែប្រែឱ្យក្រុមជំនួយពិនិត្យបាន។ ខ្ញុំមិនកែប្រែទិន្នន័យប្រព័ន្ធពិតទេ។ សូមជ្រើសរើសថាតើអ្នកចង់បានការណែនាំ ឬចង់ដាក់សំណើជំនួយជារចនាសម្ព័ន្ធ។",
+    "examples": [
+      "Please change the branch for this user",
+      "I need to update a user's department",
+      "Can support correct this request information?",
+      "Please modify these user accounts",
+      "I want to request a change to user records",
+      "Help me change the information on this request"
+    ]
+  },
+  {
+    "code": "REQUEST_SUPPORT",
+    "description": "Start a demo IT support ticket",
+    "category": "IT Support",
+    "en": "I can record a demo IT support ticket here. Tell me the issue category first (Login, System error, Form submission, Access, or Other). I will collect a description and affected module, show you a summary, and save it only after you confirm.",
+    "km": "ខ្ញុំអាចកត់ត្រាសំណើជំនួយ IT សម្រាប់ការសាកល្បងនៅទីនេះ។ សូមប្រាប់ប្រភេទបញ្ហាជាមុន (ចូលប្រព័ន្ធ កំហុសប្រព័ន្ធ ដាក់ស្នើទម្រង់ សិទ្ធិប្រើប្រាស់ ឬផ្សេងៗ)។ ខ្ញុំនឹងសួរព័ត៌មានបន្ថែម បង្ហាញសេចក្តីសង្ខេប ហើយរក្សាទុកតែបន្ទាប់ពីអ្នកបញ្ជាក់។",
+    "examples": [
+      "I need help from IT",
+      "How do I request technical support?",
+      "I want to create a support ticket",
+      "Can someone from IT help me?",
+      "request IT support",
+      "ស្នើសុំជំនួយ IT"
+    ]
+  },
+  {
+    "code": "REPORT_SYSTEM_ERROR",
+    "description": "Report a system error",
+    "category": "IT Support",
+    "en": "Note the exact error text, what you were doing, the time, and the affected module. Refresh once and retry if safe. If it continues, start an IT support request and include those details. Do not share passwords.",
+    "km": "សូមកត់ត្រាសារកំហុសពិតប្រាកដ សកម្មភាពដែលអ្នកកំពុងធ្វើ ពេលវេលា និងម៉ូឌុលដែលប៉ះពាល់។ អ្នកអាច Refresh ហើយសាកម្តងទៀត ប្រសិនបើមានសុវត្ថិភាព។ ប្រសិនបើបញ្ហានៅតែមាន សូមដាក់សំណើ IT ហើយបញ្ចូលព័ត៌មានទាំងនេះ។ កុំចែករំលែកពាក្យសម្ងាត់។",
+    "examples": [
+      "The system is showing an error",
+      "I received an unexpected error",
+      "Something is wrong with the system",
+      "application is not working",
+      "report a system problem",
+      "ប្រព័ន្ធបង្ហាញកំហុស"
+    ]
+  },
+  {
+    "code": "LOGIN_ISSUE",
+    "description": "Troubleshoot login problems",
+    "category": "IT Support",
+    "en": "Check that you are using the correct organization sign-in page and account, then retry. Check your network and keyboard layout. If your account is locked or the issue continues, contact IT support. Never send your password in chat.",
+    "km": "សូមពិនិត្យថាអ្នកប្រើទំព័រចូលប្រព័ន្ធ និងគណនីត្រឹមត្រូវ រួចសាកម្តងទៀត។ ពិនិត្យបណ្តាញ និងភាសាក្តារចុច។ ប្រសិនបើគណនីត្រូវបានចាក់សោ ឬបញ្ហានៅតែមាន សូមទាក់ទង IT។ កុំផ្ញើពាក្យសម្ងាត់តាម chat។",
+    "examples": [
+      "I cannot log in",
+      "login page won't let me in",
+      "my account is locked",
+      "sign in problem",
+      "can't access my account",
+      "ខ្ញុំមិនអាចចូលប្រព័ន្ធបាន"
+    ]
+  },
+  {
+    "code": "PASSWORD_RESET",
+    "description": "Reset a password",
+    "category": "IT Support",
+    "en": "Use the Forgot Password link on your organization's sign-in page and follow the verification steps. If self-service reset is unavailable or you cannot access your recovery method, contact IT support. Never share your password or reset code.",
+    "km": "ប្រើតំណ Forgot Password នៅទំព័រចូលរបស់អង្គការ ហើយធ្វើតាមជំហានផ្ទៀងផ្ទាត់។ ប្រសិនបើមិនអាចកំណត់ឡើងវិញដោយខ្លួនឯង ឬមិនអាចប្រើវិធីសង្គ្រោះបាន សូមទាក់ទង IT។ កុំចែករំលែកពាក្យសម្ងាត់ ឬលេខកូដសង្គ្រោះ។",
+    "examples": [
+      "How do I reset my password?",
+      "I forgot my password",
+      "change my login password",
+      "password recovery help",
+      "កំណត់ពាក្យសម្ងាត់ឡើងវិញ"
+    ]
+  },
+  {
+    "code": "SUBMISSION_ERROR",
+    "description": "Troubleshoot form submission",
+    "category": "IT Support",
+    "en": "Check required fields and validation messages, confirm attachments meet the stated limits, then retry. If Submit still fails, note the error and form name and request IT support. Avoid submitting repeatedly if it may create duplicates.",
+    "km": "ពិនិត្យវាលដែលត្រូវបំពេញ និងសារផ្ទៀងផ្ទាត់ ពិនិត្យឯកសារភ្ជាប់តាមកំណត់ រួចសាកម្តងទៀត។ ប្រសិនបើ Submit នៅតែមិនដំណើរការ សូមកត់ត្រាកំហុស និងឈ្មោះទម្រង់ ហើយស្នើជំនួយ IT។ កុំដាក់ស្នើដដែលៗ ប្រសិនបើអាចបង្កើតសំណើស្ទួន។",
+    "examples": [
+      "I cannot submit my form",
+      "submit button does not work",
+      "form submission failed",
+      "error when I submit a request",
+      "can't send the form",
+      "មិនអាចដាក់ស្នើទម្រង់បាន"
+    ]
+  },
+  {
+    "code": "PENDING_REQUEST_ISSUE",
+    "description": "A request appears delayed",
+    "category": "Workflow",
+    "en": "Check the request details and approval history for the latest activity. Processing time depends on the workflow. If it is beyond the expected time, contact the current approver or IT support with the request reference. This demo cannot look up live status.",
+    "km": "ពិនិត្យព័ត៌មានលម្អិត និងប្រវត្តិអនុម័តសម្រាប់សកម្មភាពចុងក្រោយ។ រយៈពេលដំណើរការអាស្រ័យលើលំហូរការងារ។ ប្រសិនបើលើសពីពេលរំពឹងទុក សូមទាក់ទងអ្នកអនុម័តបច្ចុប្បន្ន ឬ IT ដោយផ្តល់លេខយោង។ កំណែសាកល្បងនេះមិនអាចស្វែងរកស្ថានភាពពិតបានទេ។",
+    "examples": [
+      "My request is stuck in pending",
+      "Why is my request taking so long?",
+      "pending approval for days",
+      "request has not moved",
+      "សំណើនៅ pending យូរហើយ"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "internal-support-chatbot-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --host 0.0.0.0",
+    "build": "nuxt build",
+    "preview": "nuxt preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "nuxt": "^3.18.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  }
+}
